@@ -1,0 +1,1 @@
+Welcome to the Bender-The-Bot wiki!
